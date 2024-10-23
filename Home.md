@@ -17,7 +17,7 @@ There are four kind of repositories/branches:
 1. [mom-ocean main branch](https://github.com/mom-ocean/MOM6). Upstream canonical MOM6 repository. Constraint: History must be “clean” (no re-writing), needs to be relatable to one of our branches such that we can do edits on it.
 1. dev/access. The default `dev/access` branch in this fork tracks the `main` branch of canonical MOM6 repository. Changes are accumulated in `dev/access` prior to being proposed upstream ACCESS-NRI fork of mom-ocean main that is merged into from specialist dev forks when development work is done. **History will be re-written at times on this branch so code should not be released on it**. 
 1. dev-access-candidate-YYYYMMDD. ACCESS-NRI development branch that points to commits in “dev/access” to facilitate development work of a specific feature. 
-1. rel/0.nn.p. ACCESS-NRI branch that enables Australian releases of: i) mom-ocean rejected code and ii) allows work to progress whilst waiting for PR approval. Release branches must have a common parent on mom-ocean. nn is the major release and p is the “point” release, nn starts at 0 and p starts at 1.
+1. rel/nn.p. ACCESS-NRI branch that enables Australian releases of: i) mom-ocean rejected code and ii) allows work to progress whilst waiting for PR approval. Release branches must have a common parent on mom-ocean. nn is the major release and p is a “point” release, nn starts at 0 and p starts at 1.
 
 ### workflow
 The process for proposing changes is as follows:
