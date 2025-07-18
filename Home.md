@@ -1,5 +1,5 @@
 # ACCESS‐NRI MOM6 wiki
-This is the [ACCESS-NRI](https://www.access-nri.org.au) fork of the canonical MOM6 Ocean Model ["mom-ocean"](https://github.com/mom-ocean/MOM6).
+This is the [ACCESS-NRI](https://www.access-nri.org.au) fork of the canonical MOM6 Ocean Model ["mom-ocean"](https://github.com/mom-ocean/MOM6). It is used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3), see http://access-om3-configs.access-hive.org.au/ and https://github.com/accESS-NRI/access-om3-configs  for details ) 
 
 Authored: @chrisb13, @dougiesquire, @anton-seaice
 
